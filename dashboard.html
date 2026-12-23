@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | UniFind</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">UniFind</div>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="#" id="logoutBtn">Logout</a>
+        </div>
+    </nav>
+
+    <main class="dashboard-container">
+
+        <section class="dashboard-welcome">
+            <h1>Welcome to UniFind!</h1>
+            <p id="userName">Loading user information...</p>
+            <p>Find what you lost or help someone find their belongings.</p>
+        </section>
+
+        <section class="dashboard-actions">
+
+            <div class="dashboard-card">
+                <div class="category-icon">🔍</div>
+                <h2>Lost Items</h2>
+                <p>Search for items that have been lost on campus.</p>
+                <button class="auth-button" id="lostItemsBtn">
+                    View Lost Items
+                </button>
+            </div>
+
+            <div class="dashboard-card">
+                <div class="category-icon">🎒</div>
+                <h2>Found Items</h2>
+                <p>Explore items that have been found by students.</p>
+                <button class="auth-button" id="foundItemsBtn">
+                    View Found Items
+                </button>
+            </div>
+
+            <div class="dashboard-card">
+                <div class="category-icon">📝</div>
+                <h2>Report an Item</h2>
+                <p>Report an item you lost or found.</p>
+                <button class="auth-button" id="reportItemBtn">
+                    Create Report
+                </button>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script type="module" src="js/dashboard.js"></script>
+
+</body>
+</html>

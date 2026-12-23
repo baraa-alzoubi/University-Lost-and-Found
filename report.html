@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report an Item | UniFind</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">UniFind</div>
+        <div class="nav-links">
+            <a href="dashboard.html">Dashboard</a>
+            <a href="index.html">Home</a>
+        </div>
+    </nav>
+
+    <main class="auth-container">
+        <section class="auth-card">
+            <h1>Report an Item</h1>
+            <p class="auth-subtitle">
+                Tell us about the item you lost or found.
+            </p>
+
+            <form id="reportForm">
+
+                <label for="itemType">Report Type</label>
+                <select id="itemType" required>
+                    <option value="">Select report type</option>
+                    <option value="Lost">I Lost an Item</option>
+                    <option value="Found">I Found an Item</option>
+                </select>
+
+                <label for="itemName">Item Name</label>
+                <input
+                    type="text"
+                    id="itemName"
+                    placeholder="Example: Black Wallet"
+                    required
+                >
+
+                <label for="itemCategory">Category</label>
+                <input
+                    type="text"
+                    id="itemCategory"
+                    placeholder="Example: Electronics"
+                    required
+                >
+
+                <label for="itemDescription">Description</label>
+                <textarea
+                    id="itemDescription"
+                    placeholder="Describe the item..."
+                    required
+                ></textarea>
+
+                <label for="itemLocation">Location</label>
+                <input
+                    type="text"
+                    id="itemLocation"
+                    placeholder="Where was it lost or found?"
+                    required
+                >
+
+                <label for="itemDate">Date</label>
+                <input
+                    type="date"
+                    id="itemDate"
+                    required
+                >
+
+                <button type="submit" class="auth-button">
+                    Submit Report
+                </button>
+
+            </form>
+
+            <p id="reportMessage" class="form-message"></p>
+        </section>
+    </main>
+<script type="module" src="js/report.js"></script>
+</body>
+</html>
