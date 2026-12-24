@@ -46,3 +46,16 @@ logoutBtn.addEventListener("click", async function(event) {
     }
 
 });
+// Dashboard Navigation
+
+document.getElementById("lostItemsBtn").addEventListener("click", function() {
+    window.location.href = "items.html";
+});
+
+document.getElementById("foundItemsBtn").addEventListener("click", function() {
+    window.location.href = "items.html";
+});
+
+document.getElementById("reportItemBtn").addEventListener("click", function() {
+    window.location.href = "report.html";
+});
